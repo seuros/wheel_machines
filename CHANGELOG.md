@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/seuros/wheel_machines/compare/wheel_machines/v0.7.1...wheel_machines/v0.7.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([7369731](https://github.com/seuros/wheel_machines/commit/736973142e15601ba2b191014c59e4f33b7296dc))
+
 ## [0.7.1](https://github.com/seuros/wheel_machines/compare/wheel_machines/v0.7.0...wheel_machines/v0.7.1) (2026-11-16)
 
 
